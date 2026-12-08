@@ -1,0 +1,28 @@
+{
+  "name": "lumread-time",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RianaRim/lumread-time.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RianaRim/lumread-time/issues"
+  },
+  "homepage": "https://github.com/RianaRim/lumread-time#readme",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

@@ -1,0 +1,168 @@
+/* ==========================================================================
+   KEYFRAME ANIMATIONS & REDUCED MOTION
+   ========================================================================== */
+
+@keyframes draw {
+  to {
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+  }
+}
+
+@keyframes dr {
+  from {
+    mask-position: var(--p0);
+  }
+  to {
+    mask-position: var(--p1);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .d {
+    animation-duration: 0.01s;
+    animation-delay: 0s;
+  }
+}
+
+@keyframes ping {
+  50% {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes sheen {
+  to {
+    background-position: 100% 0;
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes pinPulse {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+@keyframes scanPulse {
+  50% {
+    stroke: rgba(246, 226, 184, 0.9);
+  }
+}
+
+@keyframes fpPulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes bevel {
+  to {
+    background-position: 300% 0;
+  }
+}
+
+@keyframes nudge {
+  50% {
+    transform: translateY(calc(-50% - 3px));
+  }
+}
+
+@keyframes sheen {
+  to {
+    background-position: 100% 0;
+  }
+}
+
+@keyframes shake {
+  20%,
+  60% {
+    transform: translate(calc(-50% - 6px), -50%);
+  }
+  40%,
+  80% {
+    transform: translate(calc(-50% + 6px), -50%);
+  }
+}
+
+@keyframes ecg {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
+@keyframes figdraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes swipe {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #s3 *,
+  #s4 * {
+    transition-duration: 0.01s !important;
+    animation-duration: 0.01s !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .draw {
+    animation-duration: 0.01s;
+    animation-delay: 0s;
+  }
+}

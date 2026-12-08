@@ -1,0 +1,44 @@
+/* ==========================================================================
+   RESET & BASE DEFAULTS
+   ========================================================================== */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1a1714;
+}
+
+:where(#s2 button) {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:where(#s2 h2, #s2 p) {
+  margin: 0;
+}
+
+:where(#s2 *, #s2 *::before, #s2 *::after) {
+  border: 0 solid rgba(255, 255, 255, 0.1);
+}
+
+#s2,
+#s2 * {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+:where(#s3 button, #s4 button) {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
